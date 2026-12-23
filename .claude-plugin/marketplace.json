@@ -1,0 +1,5 @@
+{
+  "name": "reply-token-count",
+  "owner": { "name": "Cassian422" },
+  "plugins": [{ "name": "reply-token-count", "source": "./" }]
+}

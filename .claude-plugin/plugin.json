@@ -1,0 +1,10 @@
+{
+  "name": "reply-token-count",
+  "version": "1.0.0",
+  "description": "Shows how many tokens Claude wrote, right on the line that closes each reply",
+  "author": { "name": "Cassian422" },
+  "homepage": "https://github.com/Cassian422/reply-token-count",
+  "repository": "https://github.com/Cassian422/reply-token-count",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
